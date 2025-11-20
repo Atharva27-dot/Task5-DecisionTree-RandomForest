@@ -1,0 +1,14 @@
+=== FEATURE IMPORTANCE (Decision Tree) ===
+cp: 0.2999
+ca: 0.1286
+age: 0.1149
+chol: 0.0995
+thal: 0.0791
+oldpeak: 0.0545
+trestbps: 0.0518
+thalach: 0.0435
+slope: 0.0386
+sex: 0.0359
+exang: 0.0324
+restecg: 0.0213
+fbs: 0.0000

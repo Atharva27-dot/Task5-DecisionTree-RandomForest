@@ -1,0 +1,6 @@
+=== DECISION TREE DEPTH ANALYSIS ===
+max_depth=None -> Train Acc=1.0000, Test Acc=0.9854
+max_depth=3 -> Train Acc=0.8451, Test Acc=0.8537
+max_depth=5 -> Train Acc=0.9293, Test Acc=0.8732
+max_depth=7 -> Train Acc=0.9915, Test Acc=0.9512
+max_depth=10 -> Train Acc=1.0000, Test Acc=0.9854

@@ -1,0 +1,14 @@
+=== FEATURE IMPORTANCE (Random Forest) ===
+cp: 0.1421
+thalach: 0.1173
+ca: 0.1148
+oldpeak: 0.1126
+thal: 0.0959
+age: 0.0913
+chol: 0.0778
+exang: 0.0737
+trestbps: 0.0678
+slope: 0.0487
+sex: 0.0267
+restecg: 0.0204
+fbs: 0.0108
